@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Educational tool for learning about kidney stone symptoms and prevention strategies. Not a diagnostic tool.">
+    <title>Kidney Stone Education & Self-Check</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <h1>Kidney Stone Education & Self-Check</h1>
+            <p class="subtitle">Personal Education Tool</p>
+        </header>
+
+        <!-- Global Disclaimer Banner -->
+        <div class="disclaimer disclaimer-banner">
+            <h2>⚠️ Important Disclaimer</h2>
+            <p><strong>This tool does not provide medical care, diagnosis, or treatment.</strong> It is for personal education only and cannot rule in or rule out kidney stones or any other condition. If you have severe symptoms, feel very unwell, or are worried about your health, <strong>seek in-person medical care right away</strong>.</p>
+        </div>
+
+        <!-- Tab Navigation -->
+        <nav class="tab-nav">
+            <button class="tab-button active" data-tab="symptom-checker">
+                <span class="tab-icon">🔍</span>
+                Symptom Checker
+            </button>
+            <button class="tab-button" data-tab="prevention-checkup">
+                <span class="tab-icon">🛡️</span>
+                Prevention Checkup
+            </button>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="content-area">
+            <!-- Section 1: Symptom Checker -->
+            <section id="symptom-checker" class="section-card active">
+                <h2>Symptom Reflection Tool</h2>
+                <p class="section-intro">Answer the following questions to reflect on whether your symptoms might resemble patterns sometimes seen with kidney stones. <strong>This tool cannot diagnose you.</strong></p>
+
+                <form id="symptom-form">
+                    <!-- Questions will be dynamically inserted here by JavaScript -->
+                </form>
+
+                <div class="button-container">
+                    <button type="button" id="symptom-submit" class="btn btn-primary">Review My Answers</button>
+                    <button type="button" id="symptom-reset" class="btn btn-secondary" style="display: none;">Start Over</button>
+                </div>
+
+                <!-- Results area -->
+                <div id="symptom-results" class="results-card" style="display: none;">
+                    <!-- Results will be inserted here -->
+                </div>
+            </section>
+
+            <!-- Section 2: Prevention Checkup -->
+            <section id="prevention-checkup" class="section-card">
+                <h2>Prevention & Lifestyle Checkup</h2>
+                <p class="section-intro">Reflect on lifestyle and dietary factors that may influence kidney stone risk. This is for educational purposes only—exact dietary changes depend on your individual situation and should be discussed with a healthcare professional.</p>
+
+                <form id="prevention-form">
+                    <!-- Questions will be dynamically inserted here by JavaScript -->
+                </form>
+
+                <div class="button-container">
+                    <button type="button" id="prevention-submit" class="btn btn-primary">Review My Habits</button>
+                    <button type="button" id="prevention-reset" class="btn btn-secondary" style="display: none;">Start Over</button>
+                </div>
+
+                <!-- Results area -->
+                <div id="prevention-results" class="results-card" style="display: none;">
+                    <!-- Results will be inserted here -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <p><small>This educational tool is not a substitute for professional medical advice, diagnosis, or treatment. Always consult with qualified healthcare professionals for medical concerns.</small></p>
+            <p><small>&copy; 2025 Kidney Stone Education Tool | For Personal Educational Use Only</small></p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
